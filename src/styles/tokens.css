@@ -1,0 +1,47 @@
+/*
+  Design concept: FIELD SURVEY
+  A cartographer's field desk at night - the grid reads as a terrain
+  chart being surveyed by search algorithms, not a generic puzzle board.
+  Brass instrument-gold marks the start (the surveyor's position), a
+  flare-red marks the objective, and a teal "signal" sweeps outward as
+  each algorithm explores, like sonar returns filling in a chart.
+*/
+
+:root {
+  /* surfaces */
+  --ink-950: #080c15;
+  --ink-900: #0e1526;
+  --ink-800: #16203a;
+  --ink-700: #1e2a48;
+  --line-700: #2b3a5c;
+  --line-600: #384c78;
+
+  /* text */
+  --paper: #eaeffb;
+  --muted: #8592b4;
+  --muted-dim: #5c6889;
+
+  /* signature accents */
+  --brass: #e3b15c;
+  --brass-dim: #a9834a;
+  --signal: #45c7b8;
+  --signal-dim: #2c8f85;
+  --flare: #e2543e;
+  --flare-dim: #a63f2f;
+
+  /* terrain */
+  --terrain-empty: var(--ink-900);
+  --terrain-sand: #c9a565;
+  --terrain-water: #3d76b0;
+  --terrain-wall: #700570;
+
+  /* type */
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', Menlo, monospace;
+
+  /* geometry */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --shadow-panel: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 8px 24px rgba(0, 0, 0, 0.35);
+}
